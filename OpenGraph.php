@@ -11,6 +11,7 @@ class OpenGraph {
 	public $type;
 	public $locale;
 	public $image;
+	public $twitter;
 	
 	public function __construct(){
 		// Load default values
